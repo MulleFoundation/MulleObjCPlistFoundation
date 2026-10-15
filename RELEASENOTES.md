@@ -1,6 +1,7 @@
 ## 0.22.0
 
 
+
 * add MullePropertyListYAMLFormat to the list of supported property list formats
 * note that YAML parsing requires the optional MulleObjCPlistYAMLFoundation dependency
 
