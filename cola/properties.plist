@@ -3,13 +3,14 @@
    {
       description="🏢 PropertyList parsing and printing";
       domain="github";
+      language="c";
+      dialect="objc";
       name="MulleObjCPlistFoundation";
       user="MulleFoundation";
       repo="MulleObjCPlistFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCPlistFoundation";
-       license="BSD-3-Clause";
-        version="0.22.0";
-    };
+      license="BSD-3-Clause";
+   };
    dependencies =
    (
       {
@@ -23,9 +24,9 @@
       {
          description="📒 Lists mulle-objc runtime information contained in executables.";
          domain="github";
-         name="mulle-objc-list";
-         repo="mulle-objc-list";
-         url="https://github.com/mulle-objc/mulle-objc-list";
+         name="mulle-objc-tools";
+         repo="mulle-objc-tools";
+         url="https://github.com/mulle-objc/mulle-objc-tools";
          user="mulle-objc";
       }
    );
