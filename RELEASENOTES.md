@@ -2,6 +2,16 @@
 
 
 
+
+
+
+
+
+* add MullePropertyListYAMLFormat to the list of supported property list formats
+* note that YAML parsing requires the optional MulleObjCPlistYAMLFoundation dependency
+
+
+
 * add MullePropertyListYAMLFormat to the list of supported property list formats
 * note that YAML parsing requires the optional MulleObjCPlistYAMLFoundation dependency
 
