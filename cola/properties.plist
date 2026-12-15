@@ -10,7 +10,6 @@
       repo="MulleObjCPlistFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCPlistFoundation";
       license="BSD-3-Clause";
-      version="0.22.1";
    };
    dependencies =
    (
