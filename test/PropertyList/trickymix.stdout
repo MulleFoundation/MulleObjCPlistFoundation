@@ -1,5 +1,5 @@
 {
-    databaseName = "/home/vm/h.sqlite";
+    databaseName = "/tmp/h.sqlite";
     pragmas = (
         "synchronous = OFF",
         "journal_mode = MEMORY"
